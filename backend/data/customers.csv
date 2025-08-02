@@ -1,0 +1,11 @@
+customer_id,first_name,last_name,dob,email,phone
+101,Alice,Smith,1985-03-15,alice.s@example.com,555-123-4567
+102,Bob,Johnson,1978-07-22,bob.j@example.com,555-987-6543
+103,Carol,Williams,1992-11-01,carol.w@example.com,555-111-2222
+104,David,Brown,1965-02-28,david.b@example.com,555-333-4444
+105,Eve,Davis,1980-09-10,eve.d@example.com,555-555-6666
+106,Frank,Miller,1972-04-05,frank.m@example.com,555-222-3333
+107,Grace,Wilson,1995-11-20,grace.w@example.com,555-444-5555
+108,Henry,Moore,1960-01-01,henry.m@example.com,555-666-7777
+109,Ivy,Taylor,1988-06-30,ivy.t@example.com,555-888-9999
+110,Jack,Anderson,1975-02-14,jack.a@example.com,555-000-1111
